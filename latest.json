@@ -1,4 +1,21 @@
 {
-  "latestVersion": "0.13.0",
-  "platforms": {}
+  "latestVersion": "0.14.0",
+  "platforms": {
+    "macos": {
+      "arm64": {
+        "version": "0.14.0",
+        "file": "lark-message-relay-0.14.0-mac-arm64.zip",
+        "sha256": "eb4bb75a3084b8bb513911521d5e89866d9a934f7795dfb92afab7a04cc24fae",
+        "downloadUrl": "https://github.com/landuo/lark-relay-releases/releases/download/v0.14.0/lark-message-relay-0.14.0-mac-arm64.zip"
+      }
+    },
+    "windows": {
+      "x64": {
+        "version": "0.14.0",
+        "file": "lark-message-relay-0.14.0-win-x64.exe",
+        "sha256": "a82bd22e27a519ad34daa6a7c94d2269bcefd86d4b29bc920ed60dc7248cbdb8",
+        "downloadUrl": "https://github.com/landuo/lark-relay-releases/releases/download/v0.14.0/lark-message-relay-0.14.0-win-x64.exe"
+      }
+    }
+  }
 }
