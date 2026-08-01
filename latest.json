@@ -5,7 +5,7 @@
       "arm64": {
         "version": "0.15.0",
         "file": "lark-message-relay-0.15.0-mac-arm64.zip",
-        "sha256": "6aceca5269248fc3138d8c820b38ebc073768040267153a3230d4df8e6a687d8",
+        "sha256": "6adadbdb0386ee30c83c9b774f693841f43d949d14841575aeba9f1e57115a02",
         "downloadUrl": "https://github.com/landuo/lark-relay-releases/releases/download/v0.15.0/lark-message-relay-0.15.0-mac-arm64.zip"
       }
     },
@@ -13,7 +13,7 @@
       "x64": {
         "version": "0.15.0",
         "file": "lark-message-relay-0.15.0-win-x64.exe",
-        "sha256": "af8f7d6ca6ad542d426b6ac6f99fd235157e3e10409a5ff2f94364b8da5a137b",
+        "sha256": "180c673f48ba30492f560e6e0fe1ae2571b04335ee0ec803ff3c979032ab0c58",
         "downloadUrl": "https://github.com/landuo/lark-relay-releases/releases/download/v0.15.0/lark-message-relay-0.15.0-win-x64.exe"
       }
     }
